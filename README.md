@@ -20,3 +20,33 @@ I'm a developer focused on building responsive web applications and full-stack s
 - 🌱 Continuously improving my frontend and backend development skills.
 - 🎯 Looking for **remote Junior Frontend / Full Stack Developer opportunities**.
 
+### 🛠️ Technical Skills
+
+**Frontend**
+- React.js
+- Next.js
+- JavaScript (ES6+)
+- TypeScript
+- HTML5 & CSS3
+- Tailwind CSS
+- Redux Toolkit
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+- Prisma ORM
+
+**Databases**
+- PostgreSQL
+- MongoDB
+- MySQL
+
+**Tools & Platforms**
+- Git & GitHub
+- Docker
+- Postman
+- Vercel
+
+**Cloud Knowledge**
+- Familiar with AWS core services and cloud concepts
