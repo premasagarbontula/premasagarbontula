@@ -87,3 +87,16 @@ A frontend application for managing employee records with CRUD operations, searc
 **Tech Stack:** JavaScript, HTML5, CSS3, Local Storage
 
 [GitHub Repository](https://github.com/premasagarbontula/employee_management_dashboard) | [Live Demo](https://employee-management-dashboard-bice.vercel.app/)
+
+### 💻 Languages and Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,html,css,tailwind,redux,nodejs,express,prisma,postgres,mongodb,mysql,docker,git,github,postman" />
+</p>
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=premasagarbontula&show_icons=true&theme=default" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premasagarbontula&layout=compact&theme=default" />
+</p>
