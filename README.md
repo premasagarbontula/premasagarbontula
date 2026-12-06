@@ -22,34 +22,15 @@ I'm a developer focused on building responsive web applications and full-stack s
 
 ### 🛠️ Technical Skills
 
-**Frontend**
-- React.js
-- Next.js
-- JavaScript (ES6+)
-- TypeScript
-- HTML5 & CSS3
-- Tailwind CSS
-- Redux Toolkit
+**Frontend:** React.js · Next.js · JavaScript · TypeScript · HTML5 · CSS3 · Tailwind CSS · Redux Toolkit
 
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
-- Prisma ORM
+**Backend:** Node.js · Express.js · REST APIs · Prisma ORM
 
-**Databases**
-- PostgreSQL
-- MongoDB
-- MySQL
+**Databases:** PostgreSQL · MongoDB · MySQL
 
-**Tools & Platforms**
-- Git & GitHub
-- Docker
-- Postman
-- Vercel
+**Tools:** Git · GitHub · Docker · Postman · Vercel
 
-**Cloud Knowledge**
-- Familiar with AWS core services and cloud concepts
+**Cloud Knowledge:** Familiar with AWS core services and concepts
 
 ### 🚀 Featured Projects
 
@@ -97,6 +78,6 @@ A frontend application for managing employee records with CRUD operations, searc
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=premasagarbontula&show_icons=true&theme=default" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premasagarbontula&layout=compact&theme=default" />
+  <img src="https://github-readme-stats.vercel.app/api?username=premasagarbontula&show_icons=true&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=premasagarbontula&layout=compact&hide_border=true" height="165" />
 </p>
