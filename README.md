@@ -43,13 +43,14 @@ An AI-powered travel planning application that helps users generate personalized
 
 ![AI Travel Planner](https://raw.githubusercontent.com/premasagarbontula/ai-travel-planner/main/screenshots/home.png)
 
-
 #### 2. E-shopping App
 A full-stack e-commerce application with customer authentication, product management, shopping cart and order management features.
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Context API
 
 [GitHub Repository](https://github.com/premasagarbontula/e-shopping-app) | [Live Demo](https://e-shopping-app-wiyh.onrender.com)
+
+![E-shopping App](https://raw.githubusercontent.com/premasagarbontula/e-shopping-app/main/client/src/assets/home.png)
 
 #### 3. Inventory Management System
 An inventory management application for managing products, customers, orders and stock movements.
@@ -58,6 +59,8 @@ An inventory management application for managing products, customers, orders and
 
 [GitHub Repository](https://github.com/premasagarbontula/inventory-management-system) | [Live Demo](https://inventory-management-system-five-ivory.vercel.app/)
 
+![Inventory Management Dashboard](https://raw.githubusercontent.com/premasagarbontula/inventory-management-system/main/screenshots/dashboard.png)
+
 #### 4. CineGPT
 A movie discovery application that integrates AI-powered movie search and recommendations with movie data.
 
@@ -65,12 +68,16 @@ A movie discovery application that integrates AI-powered movie search and recomm
 
 [GitHub Repository](https://github.com/premasagarbontula/cine-gpt) | [Live Demo](https://cine-gpt-c4bc8.web.app/)
 
+![CineGPT Landing Page](https://raw.githubusercontent.com/premasagarbontula/cine-gpt/main/src/assets/cinegpt-Landing%20page%20view.png)
+
 #### 5. Employee Management Dashboard
 A frontend application for managing employee records with CRUD operations, search, filtering, sorting and pagination.
 
 **Tech Stack:** JavaScript, HTML5, CSS3, Local Storage
 
 [GitHub Repository](https://github.com/premasagarbontula/employee_management_dashboard) | [Live Demo](https://employee-management-dashboard-bice.vercel.app/)
+
+![Employee Management Dashboard](https://raw.githubusercontent.com/premasagarbontula/employee_management_dashboard/main/assets/desktop%20view.png)
 
 ### 💻 Languages and Technologies
 
