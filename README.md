@@ -78,6 +78,6 @@ A frontend application for managing employee records with CRUD operations, searc
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=premasagarbontula&show_icons=true&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=premasagarbontula&layout=compact&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=premasagarbontula&show_icons=true&theme=default" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=premasagarbontula&layout=compact&theme=default" height="170" />
 </p>
