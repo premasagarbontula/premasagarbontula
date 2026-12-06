@@ -41,6 +41,9 @@ An AI-powered travel planning application that helps users generate personalized
 
 [GitHub Repository](https://github.com/premasagarbontula/ai-travel-planner) | [Live Demo](https://ai-travel-planner-sepia-nine.vercel.app/)
 
+![AI Travel Planner](https://raw.githubusercontent.com/premasagarbontula/ai-travel-planner/main/screenshots/home.png)
+
+
 #### 2. E-shopping App
 A full-stack e-commerce application with customer authentication, product management, shopping cart and order management features.
 
