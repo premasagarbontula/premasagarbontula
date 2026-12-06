@@ -4,8 +4,19 @@
 
 I'm a developer focused on building responsive web applications and full-stack solutions using modern JavaScript technologies.
 
-- 🔭 Working with **React, Next.js, TypeScript, Node.js and Express**
-- 🌱 Continuously improving my frontend and backend development skills
-- 💻 Interested in building scalable, user-friendly web applications
-- 🎯 Looking for **remote Junior Frontend / Full Stack Developer opportunities**
+### 💼 Experience
+
+**Full Stack Developer Intern | CommuSync Private Limited**  
+*July 2026 – Present*
+
+- Contributing to the development of a multi-organization hiring platform.
+- Working with **Next.js, React, TypeScript, Node.js, Express and PostgreSQL**.
+- Contributing to features across recruitment workflows, including applications, resume parsing and AI-powered candidate matching.
+- Collaborating with team members on development, testing and production-readiness activities.
+
+### 🚀 About Me
+
+- 💻 Interested in building scalable, user-friendly web applications.
+- 🌱 Continuously improving my frontend and backend development skills.
+- 🎯 Looking for **remote Junior Frontend / Full Stack Developer opportunities**.
 
