@@ -50,3 +50,40 @@ I'm a developer focused on building responsive web applications and full-stack s
 
 **Cloud Knowledge**
 - Familiar with AWS core services and cloud concepts
+
+### 🚀 Featured Projects
+
+#### 1. AI Travel Planner
+An AI-powered travel planning application that helps users generate personalized travel itineraries and explore trip recommendations.
+
+**Tech Stack:** Next.js, React, TypeScript, Node.js, Express.js, MongoDB, Gemini AI
+
+[GitHub Repository](https://github.com/premasagarbontula/ai-travel-planner) | [Live Demo](https://ai-travel-planner-sepia-nine.vercel.app/)
+
+#### 2. E-shopping App
+A full-stack e-commerce application with customer authentication, product management, shopping cart and order management features.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Context API
+
+[GitHub Repository](https://github.com/premasagarbontula/e-shopping-app) | [Live Demo](https://e-shopping-app-wiyh.onrender.com)
+
+#### 3. Inventory Management System
+An inventory management application for managing products, customers, orders and stock movements.
+
+**Tech Stack:** React.js, Vite, Node.js, Express.js, MySQL
+
+[GitHub Repository](https://github.com/premasagarbontula/inventory-management-system) | [Live Demo](https://inventory-management-system-five-ivory.vercel.app/)
+
+#### 4. CineGPT
+A movie discovery application that integrates AI-powered movie search and recommendations with movie data.
+
+**Tech Stack:** React.js, Redux Toolkit, Firebase, OpenAI API, TMDB API
+
+[GitHub Repository](https://github.com/premasagarbontula/cine-gpt) | [Live Demo](https://cine-gpt-c4bc8.web.app/)
+
+#### 5. Employee Management Dashboard
+A frontend application for managing employee records with CRUD operations, search, filtering, sorting and pagination.
+
+**Tech Stack:** JavaScript, HTML5, CSS3, Local Storage
+
+[GitHub Repository](https://github.com/premasagarbontula/employee_management_dashboard) | [Live Demo](https://employee-management-dashboard-bice.vercel.app/)
